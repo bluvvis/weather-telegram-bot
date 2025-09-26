@@ -1,6 +1,22 @@
 # 🌤️ Weather Telegram Bot
 
-Российский телеграм-бот для прогноза погоды сРасчет температуры: `(утро + день×2 + вечер + ночь) / 5` с акцентом на дневную температуру.
+[![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/)
+[![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-Latest-green.svg)](https://core.telegram.org/bots/api)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/bluvvis/weather-telegram-bot?style=social)](https://github.com/bluvvis/weather-telegram-bot)
+
+Российский телеграм-бот для прогноза погоды с рекомендациями по одежде и визуальными персонажами.
+
+## 🎯 Демонстрация
+
+![Bot Demo](https://img.shields.io/badge/Status-Active-brightgreen.svg)
+
+**Попробуйте бота:** [@big_lovely_weather_bot](https://t.me/big_lovely_weather_bot)
+
+### 📱 Основные команды:
+- `/start` - Начать работу с ботом
+- Отправить геолокацию 📍
+- Написать название города 🏙️Расчет температуры: `(утро + день×2 + вечер + ночь) / 5` с акцентом на дневную температуру.
 
 ### 📊 Логирование запросов
 
@@ -147,6 +163,19 @@ python3 main.py
 - `clothing.py` - логика рекомендаций одежды
 - `messages.py` - форматирование ответов
 - `handlers.py` - обработка команд пользователей
+
+## 🤝 Участники
+
+- **bluvvis** - Разработка и поддержка
+- **Команда Биг Ловели** - Идея и тестирование
+
+## 📄 Лицензия
+
+Этот проект лицензирован под MIT License - подробности в файле [LICENSE](LICENSE).
+
+## 🌟 Поддержка проекта
+
+Если проект вам нравится, поставьте ⭐ на GitHub!
 
 ---
 
