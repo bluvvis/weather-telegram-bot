@@ -4,23 +4,74 @@ __pycache__/
 *$py.class
 *.so
 .Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 env/
 venv/
 ENV/
+.venv/
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
+
+# Configuration (содержит секретные ключи)
+config/config.py
+
+# Generated images and charts
+images/*.png
+images/*.jpg
+images/*.jpeg
+images/week_forecast_*.png
+!images/.gitkeep
+
+# Data files (могут содержать персональные данные)
+data/user_data.json
+data/city_requests.csv
+!data/.gitkeep
+
+# Logs
+logs/*.log
+*.log
+bot.log
+
+# Temporary files
+temp/
+tmp/
+.tmp/
 
 # OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 
-# Bot specific
-bot.log
-*.log
+# Backup files
+*_OLD.*
+*_old.*
+*.backup
+*.bak
+*_backup.*
 
-# City requests data (optional - можно раскомментировать если не хотите пушить данные)
-# city_requests.csv
+# Development and testing
+test_*.py
+debug_*.py

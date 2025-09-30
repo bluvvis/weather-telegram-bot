@@ -7,7 +7,7 @@ import urllib.request
 import urllib.parse
 from typing import Optional
 
-from .config import GEOCODING_TIMEOUT
+from config.config import GEOCODING_TIMEOUT
 
 
 def get_city_coordinates(city_name: str) -> Optional[tuple]:
